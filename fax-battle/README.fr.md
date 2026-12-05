@@ -1,4 +1,4 @@
-# Faxanadu Battle 1.6
+# Faxanadu Battle 1.7
 
 *[English version](README.md)*
 
@@ -8,7 +8,7 @@ encore en ajustement.
 
 ## Utilisation
 
-Appliquez le patch `fax-battle-1.6.ips` ou `.bps` sur une ROM propre de la version USA.
+Appliquez le patch `fax-battle-1.7.ips` ou `.bps` sur une ROM propre de la version USA.
 Jouez dans un émulateur comme Mesen : le jeu a besoin de 8 Ko de mémoire de travail
 supplémentaire, il ne fonctionne donc pas sur une cartouche originale.
 
@@ -33,8 +33,15 @@ CPU, ou regarder deux CPU se battre. Le Joueur 2 commence comme un CPU avec une
 personnalité au hasard, en Facile.
 
 Ensuite chaque joueur choisit un combattant et appuie sur A pour être prêt (B
-annule), puis vous choisissez une arène avec Gauche/Droite : vous voyez le vrai
-écran avant de confirmer avec A. Select revient au panneau de préparation.
+annule). L'arène se choisit en deux temps sous l'Arbre-Monde : Haut et Bas
+choisissent une région et A l'ouvre, puis vous choisissez une de ses arènes et A
+montre le vrai écran, A encore pour combattre et B pour revenir. Les régions
+écrites en vert n'ont pas encore d'arène jouable ; on peut quand même les ouvrir
+pour voir leurs salles, et Start montre toutes les salles d'une région. Select
+revient au panneau de préparation.
+
+Laissez l'écran titre tranquille un moment et le jeu joue une courte
+démonstration ; A ou Start vous fait entrer.
 
 Start met le combat en pause. En pause, Haut/Bas et Gauche/Droite choisissent une
 nouvelle personnalité et une nouvelle difficulté de CPU pour la prochaine manche,
@@ -84,6 +91,19 @@ ses attaques de près.
 
 Les coups que vous donnez et ceux que vous recevez remplissent votre jauge de
 puissance.
+
+## Le haut de l'écran
+
+Chaque joueur a une barre sur la première ligne : la vie en vert dans un Duel, le
+temps de couronne en or (jusqu'à 30 secondes) en Crown Scramble. Sous
+le nom, les blocs cyan après `S` sont la jauge de puissance ; elle clignote en
+blanc quand elle est pleine. Après la jauge, `DEF` s'affiche pendant que vous vous
+gardez et `FLY` tant que dure le saut aérien supplémentaire.
+
+La troisième ligne montre les commandes pendant les premières secondes d'une
+manche, puis indique comment mettre en pause ; l'écran de pause liste toutes les
+commandes. Les événements comme une couronne volée ou l'arrivée du boss
+apparaissent sur cette ligne au moment où ils se produisent.
 
 ## Combattants
 
@@ -180,12 +200,15 @@ Chaque arène a son truc à elle :
 ## Résultats
 
 Après une partie, un panneau montre le gagnant (ou un match nul), le nom des deux
-combattants et leur temps de couronne ou leurs PV, et permet de rejouer ou de
-revenir modifier la configuration. La musique de victoire tourne en boucle
-jusqu'à ce que vous partiez.
+combattants et leur temps de couronne ou leurs PV, le score entre les deux joueurs
+et qui a gagné les dernières parties. Une victoire peut mériter sa propre ligne,
+par exemple une remontée. De là, vous pouvez rejouer, changer d'arène ou revenir à
+la préparation du match. La musique de victoire tourne en boucle jusqu'à ce que
+vous partiez.
 
 ## Versions
 
+- **1.7** : la vie, la couronne et la puissance en barres de couleur, les arènes choisies par région sous l'Arbre-Monde avec une image de chacune, une courte ouverture avant chaque manche, un score et les derniers gagnants sur le panneau de résultats, une démonstration sur l'écran titre, des menus et des indications plus nets.
 - **1.6** : un livre qui invoque un monstre, la couronne tombe quand Bihoruda saisit son porteur et celui qui l'a perdue attend deux secondes, les visiteurs dans leurs propres couleurs, le rayon du Hero est le sort Thunder du jeu, les corniches de Zenith Loop suivent la roche.
 - **1.5** : panneau de préparation du match, menu de pause, un truc dans chaque arène, les échelles de Dartmoor, trois visiteurs, explosion de K.-O., coups plus nerveux.
 - **1.1** : jouer contre le CPU, présentations des combattants, plus d'arènes, un écran d'objets et de résultats.

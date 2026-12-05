@@ -1,4 +1,4 @@
-# Faxanadu Battle 1.6
+# Faxanadu Battle 1.7
 
 *[Version française](README.fr.md)*
 
@@ -7,7 +7,7 @@ and fight a friend or the CPU. Experimental; the balance is still being tuned.
 
 ## Use
 
-Patch a clean dump of the USA release with `fax-battle-1.6.ips` or `.bps`. Play in an
+Patch a clean dump of the USA release with `fax-battle-1.7.ips` or `.bps`. Play in an
 emulator such as Mesen: the game needs 8 KB of extra work RAM, so it doesn't run on an
 original cartridge.
 
@@ -30,9 +30,15 @@ goes on to the fighters from any row. A side can be a person or a CPU, so you ca
 play one on one, take on a CPU, or watch two CPUs fight. Player 2 starts as a CPU
 with a random personality, on Easy.
 
-Then each player picks a fighter and presses A to be ready (B cancels), and you
-pick an arena with Left/Right, seeing the real screen before you confirm with A.
+Then each player picks a fighter and presses A to be ready (B cancels). The arena
+is picked in two steps under the World Tree: Up and Down choose a region and A opens
+it, then you choose one of its arenas and A shows the real screen, with A again to
+fight and B to go back. Regions listed in green have no arena to fight in yet; they
+can still be opened to look at their rooms, and Start shows every room of a region.
 Select returns to the setup panel.
+
+Leave the title screen alone for a while and the game plays a short demonstration;
+A or Start joins in.
 
 Start pauses a fight. While paused, Up/Down and Left/Right pick a new CPU
 personality and difficulty for the next round, A restarts the round, Select quits
@@ -81,6 +87,17 @@ default: it thinks slower and holds back about half of its attacks up close.
 Hits you land and hits you take fill your power meter, so it rewards fighting
 rather than waiting: a hit you land is worth twice one you take. Both fighters
 start a round with one special already available.
+
+## The top of the screen
+
+Each player has a bar on the first line: green health in a Duel, gold crown time
+(up to 30 seconds) in a Crown Scramble. Under the name, the cyan blocks after `S`
+are the power meter; it flashes white when it fills. After the meter, `DEF` shows
+while you guard and `FLY` while the extra air jump lasts.
+
+The third line shows the controls for the first seconds of a round, then says how
+to pause; the pause screen lists every control. Events such as a stolen crown or
+the boss's arrival appear on that line as they happen.
 
 ## Fighters
 
@@ -172,11 +189,17 @@ Each arena has a trick of its own:
 ## Results
 
 After a match a panel shows the winner (or a draw), both fighters' names and their
-final crown time or health, and lets you rematch or go back to change the setup.
-The victory music loops until you leave.
+final crown time or health, the running score between the two players and who won
+the last few matches. A win can earn a line of its own, such as a comeback. From
+there you can rematch, change arena, or go back to the match setup. The victory
+music loops until you leave.
 
 ## Versions
 
+- **1.7**: health, crown and power shown as coloured bars, arenas chosen by region
+  under the World Tree with a picture of each one, a short opening before every
+  round, a running score and recent winners on the results panel, a demonstration
+  on the title screen, tidier menus and hints.
 - **1.6**: a book that summons a monster, the crown drops when Bihoruda grabs its
   holder and the dropper waits two seconds for it, visitors in their own colours,
   the Hero's beam is the game's Thunder spell, Zenith Loop's ledges match the rock.
