@@ -1,4 +1,4 @@
-# Faxanadu Battle 1.6 — the fighters
+# Faxanadu Battle 1.7 — the fighters
 
 *[Version française](FIGHTERS.fr.md)* · *[Back to Faxanadu Battle](README.md)*
 
@@ -172,7 +172,8 @@ with a floor of eight, two more reach, and much shorter timing at two updates
 of startup, seven active and six of recovery.
 
 **Guard.** Hold Down on the ground to block an attack from the front. It
-spends power, and a charged attack goes through it.
+spends power, and a charged attack goes through it. `DEF` shows beside your
+power meter while the guard is up.
 
 ## Power
 
@@ -180,6 +181,10 @@ The meter fills from fighting, not from waiting: sixteen for a hit you land,
 eight for a hit you take that does not finish you. A special cannot refund
 its own meter. Everyone starts a round with one cast already available, so
 the first special can arrive at any moment.
+
+Since 1.7 you can see it: the cyan blocks after `S` under each name are the
+meter, one block for every sixteen. Four blocks is a full meter, and it flashes
+white when the special is ready.
 
 ## Small things worth knowing
 

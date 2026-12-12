@@ -1,4 +1,4 @@
-# Faxanadu Battle 1.6 — les combattants
+# Faxanadu Battle 1.7 — les combattants
 
 *[English version](FIGHTERS.md)* · *[Retour à Faxanadu Battle](README.fr.md)*
 
@@ -180,7 +180,8 @@ avec un plancher à huit, deux de portée en plus, et un timing bien plus court
 à deux mises à jour de départ, sept actives et six de récupération.
 
 **Garde.** Maintenez Bas au sol pour bloquer une attaque venant de face. Ça
-consomme du pouvoir, et une attaque chargée passe au travers.
+consomme du pouvoir, et une attaque chargée passe au travers. `DEF` s'affiche
+à côté de votre jauge tant que la garde est levée.
 
 ## Le pouvoir
 
@@ -188,6 +189,10 @@ La jauge se remplit en se battant, pas en attendant : seize pour un coup
 placé, huit pour un coup encaissé qui ne vous achève pas. Une spéciale ne
 peut pas se rembourser elle-même. Tout le monde commence la manche avec une
 charge déjà disponible, donc la première spéciale peut tomber n'importe quand.
+
+Depuis la 1.7, on la voit : les blocs cyan après `S` sous chaque nom sont la
+jauge, un bloc par tranche de seize. Quatre blocs font une jauge pleine, et
+elle clignote en blanc quand la spéciale est prête.
 
 ## Petites choses à savoir
 
