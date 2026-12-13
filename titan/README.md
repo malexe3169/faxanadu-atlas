@@ -1,4 +1,4 @@
-# Faxanadu Titan 1.0
+# Faxanadu Titan 1.0.1
 
 *[Version française](README.fr.md)*
 
@@ -10,8 +10,8 @@ Titan comes as two patches with the same rules:
 
 | patch | base | for |
 | --- | --- | --- |
-| `faxanadu-titan-vanilla-1.0` | the untouched original game | players who want the original and nothing else |
-| `faxanadu-titan-qol-1.0` | [QoL Edition 1.3](../qol-edition): enemy health bars, faster transitions, options menu, battery save, smart keys and mattock | players who want the comforts with the rules |
+| `faxanadu-titan-vanilla-1.0.1` | the untouched original game | players who want the original and nothing else |
+| `faxanadu-titan-qol-1.0.1` | [QoL Edition 1.3](../qol-edition): enemy health bars, faster transitions, options menu, battery save, smart keys and mattock | players who want the comforts with the rules |
 
 Both apply to a clean dump of the USA release; you do not patch on top of
 the QoL Edition yourself.
@@ -80,8 +80,8 @@ The patched game is right if either hash matches:
 
 | patch | file SHA-1 | body SHA-1 |
 | --- | --- | --- |
-| `faxanadu-titan-vanilla-1.0` | `07be5344b7b41ea6358df7a674e80b00ba448a20` | `6dd16c647d7057ab1b747aa40a62262267dbc25a` |
-| `faxanadu-titan-qol-1.0` | `bfea207508838a3f0e6d436efdf84fc4b92f1422` | `357ef78bf13e6d24861bc9fc7b91eb51e171ad7a` |
+| `faxanadu-titan-vanilla-1.0.1` | `52c730cbe915dd7bb42a867e214ebefce0ce851f` | `3cfdfca9e9081bd2a5bb4372e91fdad4bc0e2f30` |
+| `faxanadu-titan-qol-1.0.1` | `80f89ec488f30253104cca2f0cca60d21ba248d9` | `cf11aa84996f799e1cc4a4b86e28abd32983daa0` |
 
 ## Credits
 
@@ -95,6 +95,9 @@ the game works comes from chipx86's
 
 ## Versions
 
+- **1.0.1**: the death text of 1.0 shifted every message after it by one, so
+  touching Poison said "I've got the Magical Rod." and the other pickup and
+  "power is gone" lines named the wrong thing. Fixed; nothing else changes.
 - **1.0**: one life with the death window, no password entry, 125% enemy
   health, 150% enemy damage, 6-frame enemy recovery, item timers that pausing
   cannot stretch. Two patches: Vanilla, and QoL (on QoL Edition 1.3) where

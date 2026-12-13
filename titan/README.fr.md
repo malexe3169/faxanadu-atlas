@@ -1,4 +1,4 @@
-# Faxanadu Titan 1.0
+# Faxanadu Titan 1.0.1
 
 *[English version](README.md)*
 
@@ -10,8 +10,8 @@ Titan existe en deux patchs aux mêmes règles :
 
 | patch | base | pour |
 | --- | --- | --- |
-| `faxanadu-titan-vanilla-1.0` | le jeu original intact | ceux qui veulent l'original et rien d'autre |
-| `faxanadu-titan-qol-1.0` | la [QoL Edition 1.3](../qol-edition) : barres de vie ennemies, transitions plus rapides, menu d'options, sauvegarde sur batterie, clés et pioche automatiques | ceux qui veulent le confort avec les règles |
+| `faxanadu-titan-vanilla-1.0.1` | le jeu original intact | ceux qui veulent l'original et rien d'autre |
+| `faxanadu-titan-qol-1.0.1` | la [QoL Edition 1.3](../qol-edition) : barres de vie ennemies, transitions plus rapides, menu d'options, sauvegarde sur batterie, clés et pioche automatiques | ceux qui veulent le confort avec les règles |
 
 Les deux s'appliquent sur une ROM propre de la version USA ; vous n'avez pas
 à patcher par-dessus la QoL Edition vous-même.
@@ -88,8 +88,8 @@ Le jeu patché est le bon si l'une des deux sommes correspond :
 
 | patch | SHA-1 du fichier | SHA-1 du corps |
 | --- | --- | --- |
-| `faxanadu-titan-vanilla-1.0` | `07be5344b7b41ea6358df7a674e80b00ba448a20` | `6dd16c647d7057ab1b747aa40a62262267dbc25a` |
-| `faxanadu-titan-qol-1.0` | `bfea207508838a3f0e6d436efdf84fc4b92f1422` | `357ef78bf13e6d24861bc9fc7b91eb51e171ad7a` |
+| `faxanadu-titan-vanilla-1.0.1` | `52c730cbe915dd7bb42a867e214ebefce0ce851f` | `3cfdfca9e9081bd2a5bb4372e91fdad4bc0e2f30` |
+| `faxanadu-titan-qol-1.0.1` | `80f89ec488f30253104cca2f0cca60d21ba248d9` | `cf11aa84996f799e1cc4a4b86e28abd32983daa0` |
 
 ## Crédits
 
@@ -104,6 +104,10 @@ de ce que nous savons du fonctionnement du jeu vient du
 
 ## Versions
 
+- **1.0.1** : le texte de mort de la 1.0 décalait d'un cran tous les messages
+  qui le suivent ; toucher le poison affichait le message de la baguette
+  magique, et les autres messages de ramassage et de fin d'effet nommaient le
+  mauvais objet. Corrigé ; rien d'autre ne change.
 - **1.0** : une seule vie avec la fenêtre de mort, pas de saisie de mot de
   passe, 125 % de vie ennemie, 150 % de dégâts ennemis, récupération ennemie
   en 6 images, compteurs d'objets que la pause ne peut plus allonger. Deux
